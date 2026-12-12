@@ -1,15 +1,15 @@
 {
-  "name": "cold-store-thermal-review-203",
+  "name": "cold-store-thermal-review-203-seam",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "冷库门封维修前后热像复核（203 主任务：240x144 双图、4 格右偏对齐、同窗同尺、连续温标复核）",
+  "description": "冷库门封双剖线复核（203-2：维修前热像、上/下门缝原测线与下移复测线、转角对齐轴位、共用温度刻度、同图/分图两种画法）",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build --base ./ --target esnext",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit",
-    "verify": "node scripts/verify-acceptance.mjs --serve"
+    "verify": "node scripts/verify-seam-acceptance.mjs --serve"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.4.1",

@@ -1,4 +1,4 @@
-# 冷库门封热像复核（203 主任务）—— 一键构建并静态托管
+# 冷库门封双剖线复核（203-2）—— 一键构建并静态托管
 # 多阶段：Node 22 构建 React + TypeScript + Vite，Nginx 托管 dist。
 FROM node:22-alpine AS build
 WORKDIR /app
@@ -8,7 +8,7 @@ COPY package.json package-lock.json ./
 # 题目环境已配置 npmmirror；如需官方源可删除 --registry 参数。
 RUN npm ci --no-audit --no-fund --registry=https://registry.npmmirror.com
 
-# 拷贝源码与 public/data（两份 240×144 原始读数、操作序列 JSON）。
+# 拷贝源码与 public/data（维修前读数、样本测线 JSON）。
 COPY . .
 RUN npm run build
 
